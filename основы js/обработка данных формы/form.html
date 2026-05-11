@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>конвертер</title>
+</head>
+<body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+<div class="container">
+    <h3>Конвертер величин</h3>
+    <input type="number" id="val" placeholder="Введите значение">
+
+    <select id="mode">
+        <optgroup label="Вес">
+            <option value="poodToKg">Пуд → Килограмм</option>
+            <option value="kgToPood">Килограмм → Пуд</option>
+            <option value="lbToKg">Фунт → Килограмм</option>
+            <option value="kgToLb">Килограмм → Фунт</option>
+        </optgroup>
+        <optgroup label="Длина">
+            <option value="mToFt">Метр → Фут</option>
+            <option value="ftToM">Фут → Метр</option>
+            <option value="kmToMi">Километр → Миля</option>
+            <option value="miToKm">Миля → Километр</option>
+        </optgroup>
+        <optgroup label="Температура">
+            <option value="cToF">Цельсий → Фаренгейт</option>
+            <option value="fToC">Фаренгейт → Цельсий</option>
+            <option value="cToK">Цельсий → Кельвин</option>
+            <option value="kToC">Кельвин → Цельсий</option>
+        </optgroup>
+    </select>
+
+    <button onclick="convert()">Рассчитать</button>
+
+    <p>Результат: <span id="resText">------</span></p>
+</div>
+
+<script src="form.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+:root {
+  --primary-color: #2c3e50;
+  --accent-color: #e74c3c;
+  --highlight-color: #f1c40f;
+  --text-padding: 10px;
+  --dynamic-font: clamp(1rem, 3vw, 2.5rem);
+}
+
+/*0,0,0,1 */
+h2 {
+  color: var(--primary-color)  !important;
+  font-family: sans-serif;
+}
+
+/* 0,1,0,0 */
+#docs {
+  background-color: var(--highlight-color);
+  padding: var(--text-padding);
+}
+
+/*0,1,0,1 */
+#first h1 {
+  font-size: var(--dynamic-font);
+  color: var(--accent-color);
+}
+
+
+/*0,0,0,2 */
+body > h1 {
+  text-decoration: underline;
+  margin-top: 20px;
+}
+
+/* 0,0,1,0 */
+.marked {
+  background-color: var(--highlight-color);
+  font-weight: bold;
+}
+
+
+/* 0,0,1,1 */
+li.marked {
+  list-style-type: square;
+  color: #333;
+}
+
+/*0,1,0,0 */
+#intro ~ * {
+  font-style: italic;
+  opacity: 0.8;
+}
+
+
+button {
+  -webkit-appearance: none; 
+  -moz-appearance: none;   
+  appearance: none;
+}
+
+
+
+/*0,0,0,1 */
+p {
+  color: blue;
+}
+
+/* 0,0,0,1*/
+p {
+  color: green; 
+}

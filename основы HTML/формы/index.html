@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>YAMAHA-shop</h1>
+
+    <form action="reg">
+    <fieldset>
+        <legend>Регистрация</legend>
+        <input type="text" size="50" placeholder="ФИО" required="required"> ФИО <br> <br>
+
+        <input type="text" size="30" placeholder="Логин" required="required"> Логин <br>
+        <input type="password" size ="30" placeholder="Пароль"> Пароль <br> <br>
+
+        <input type="tel" id="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="Номер телефона" required="required"> Номер телефона <br>
+        <input type="email" id="email" placeholder="E-mail"> E-mail <br> <br> 
+
+        <input type="number" placeholder="возраст">возраст <br> <br>
+
+        <fieldset>
+            <legend>Пол</legend>
+            <label ><input type="radio" name = "cc" value="муж"> мужчина</label>
+            <label ><input type="radio" name="cc" value="жен"> женщина</label>
+        </fieldset> <br>
+
+        <fieldset>
+            <legend>права категории </legend>
+
+            <label> <input type="checkbox" name="ww" >A </label>
+            <label> <input type="checkbox" name="ww" >A1 </label>
+            <label> <input type="checkbox" name="ww" >B </label>
+            <label> <input type="checkbox" name="ww" >M </label>
+        </fieldset> <br> <br>
+
+        <input type="reset">
+        <input type="submit">
+    </fieldset> <br> <br>
+    </form>
+    
+    <fieldset>
+        <legend>Доставка мотоцикла</legend>
+
+        <input type="search" placeholder="Поиск мотоцикла"> <br> <br>
+
+        <datalist id="moto-type">
+            <option value="спорт"></option>
+            <option value="чоппер"></option>
+            <option value="нейкид"></option>
+            <option value="эндуро"></option>
+            <option value="тур-эндуро"></option>
+        </datalist>
+
+        <input type="color" id="color" value="#0000ff"> цвет <br> <br>
+        <fieldset>
+            <legend>Способ доставки</legend>
+            <label ><input type="radio" name = "qq" value="доставка" required="required"> доставка по адресу   </label>
+            <label ><input type="radio" name =  "qq" value = "самовывоз" required="required"> самовывоз из магазина  </label>
+        </fieldset> <br>
+
+        <input type="date" required="required"> выберите удобную дату доставки <br> <br>
+
+        <fieldset>
+            <legend>Удобное время для доставки</legend>
+            <select name="удобное время доставки">
+
+            <optgroup label="утро">
+                <option> 8:00 - 10:00</option>
+                <option selected="selected"> 10:00 - 12:00</option>
+            </optgroup>
+
+            <optgroup label="день">
+                <option> 12:00 - 14:00</option>
+                <option> 14:00 - 16:00</option>
+            </optgroup>
+
+            <optgroup label="вечер">
+                <option> 16:00 - 18:00</option>
+                <option> 18:00 - 20:00</option>
+            </optgroup>
+        </select>
+        </fieldset> <br> <br>
+
+            <input type="file"> загрузите чек об оплате <br> <br>
+
+            <textarea rows="4" cols="20">
+                Введите комментарий для курьера
+            </textarea> <br> <br>
+
+        <input type="reset">
+        <input type="submit">
+    </fieldset>
+</body>
+</html>

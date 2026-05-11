@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>map</title>
+</head>
+<body>
+    <figure>
+        <a href="https://domic.isu.ru" target="_blank" title="Перейти в домик">
+            <img src="../картыИзображений/images/imit.jpg" width="100" height="100" alt="ИМИТ">
+        </a>
+            <figcaption>
+                Нажмите на изображение, чтобы перейти к домику.</figcaption>
+    </figure>
+
+    <h1>Интерактивное изображение</h1>
+        <img src="../картыИзображений/images/base.jpg" alt="Геометрические фигуры" usemap="#myMap" width="300" height="300">
+        <map name="myMap">
+            <area shape="circle" coords="88,88,60" href="https://www.google.com" alt="Google" target="_blank">
+            <area shape="rect" coords="138,175,278,269" href="https://www.yandex.ru" alt="Yandex" target="_blank">
+            <area shape="poly" coords="231,37,271,89,231,141,191,90" href="https://raspmath.isu.ru/selectGroup" alt="RaspMath" target="_blank">
+            <area shape="default" href="https://domic.isu.ru" alt="Domic" target="_blank">
+        </map>
+
+
+</body>
+</html>

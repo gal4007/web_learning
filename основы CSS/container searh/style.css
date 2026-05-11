@@ -1,0 +1,63 @@
+
+.container-wrapper {
+  container-type: inline-size; 
+  resize: both;                
+  overflow: auto;              
+  min-width: 250px;
+  border: 2px dashed #ccc;
+  padding: 20px;
+  background: #f9f9f9;
+}
+
+.address {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-family: sans-serif;
+}
+
+.address div {
+  display: flex;
+  flex-direction: column;
+}
+
+.address input {
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+@container (min-width: 450px) {
+  .address {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+  }
+  
+  .address__title {
+    grid-column: span 2;
+    font-size: 1.5rem;
+  }
+}
+
+@container (min-width: 700px) {
+  .address {
+    grid-template-columns: repeat(3, 1fr); 
+  }
+
+  .address__title {
+    grid-column: span 3;
+    color: #2c3e50;
+  }
+
+  .address div {
+    flex-direction: row; 
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .address span {
+    margin-right: 10px;
+    flex-shrink: 0;
+  }
+}
